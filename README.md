@@ -1,6 +1,5 @@
-# Data Profiling for AI-Cost-Optimization (ARC Prize 2026)
-
-<<Screenshot of Dashboard with 3 visuals>>
+# Data Profiling for AI Cost Optimization (ARC Prize 2026)
+<img width="1308" height="418" alt="Image" src="https://github.com/user-attachments/assets/baac9641-1e93-4e3e-9ba9-1176f55c9a11" />
 
 ## 📌 Executive Summary
 Companies waste massive budgets when AI systems struggle to process raw data. This project delivers an automated ETL data pipeline and a Tableau dashboard to locate data bottlenecks, providing diagnostic reporting before committing to expensive model training cycles. 
@@ -13,10 +12,12 @@ Companies waste massive budgets when AI systems struggle to process raw data. Th
 <<Link for Python EDA & Data Cleaning>>.
 
 ## 📊 Interactive Tableau Dashboard Overview
-<<Individual Screenshots for each tableau visual x3>>
-<Link for tableau dashboard>
+<img width="1308" height="418" alt="Image" src="https://github.com/user-attachments/assets/baac9641-1e93-4e3e-9ba9-1176f55c9a11" />
+
 **Dashboard Layout Highlights:** 
-Includes a structural volume matrix heatmap for task layouts, a color density scatter plot tracking sample availability, and KPI cards for executive review.*
+Includes a structural volume matrix **heatmap for task layouts** and **KPI cards** for executive review.
+
+Link for tableau dashboard:: https://public.tableau.com/authoring/ARC-AGI-2Hackathon2026_Dashboard_/Dashboard1#1
 
 ## 🛠️Data Engineering & ETL Pipeline
 * **Ingestion & Parsing:** Developed a Python automated script using `pandas` and `json` libraries to ingest nested, semi-structured JSON spatial datasets.
