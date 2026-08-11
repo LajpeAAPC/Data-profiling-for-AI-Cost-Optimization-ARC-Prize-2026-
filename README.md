@@ -9,7 +9,7 @@ Companies waste massive budgets when AI systems struggle to process raw data. Th
 **The Data Scarcity Constraint:** High-density tasks (featuring up to **10 distinct variables/colors**) are paired with highly restricted training samples. This forces system **errors due to a data volume shortage rather than core algorithmic failures.**
 
 ## 🛠️ Tech Stack and Analytical Skills 
-<<Link for Python EDA & Data Cleaning>>.
+Link for Python EDA & Data Cleaning: https://github.com/LajpeAAPC/Data-profiling-for-AI-Cost-Optimization-ARC-Prize-2026-/blob/main/Python%20Code
 
 ## 📊 Interactive Tableau Dashboard Overview
 <img width="1308" height="418" alt="Image" src="https://github.com/user-attachments/assets/baac9641-1e93-4e3e-9ba9-1176f55c9a11" />
