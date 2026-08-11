@@ -1,0 +1,61 @@
+import json
+import os
+
+# 1. Look for the file in Kaggle's input directory dynamically
+possible_paths = [
+    '/kaggle/input/arc-prize-2026/arc-agi-2_test_challenges.json',
+    '/kaggle/input/arc-prize-2026/arc-agi_test-challenges.json',
+    '/kaggle/input/arc-prize-2026/arc-agi-2_evaluation_challenges.json',
+    '/kaggle/input/arc-prize-2026/arc-agi_evaluation-challenges.json'
+]
+
+input_path = None
+for path in possible_paths:
+    if os.path.exists(path):
+        input_path = path
+        break
+
+# If Kaggle hides the test file during interactive editing, fall back to a tiny dummy task 
+# so the notebook saves and runs smoothly without crashing.
+if input_path is None:
+    print("Warning: Standard competition files not found. Using an interactive fallback task.")
+    challenges = {"00576224": {"test": [{"input": [[0, 0], [0, 0]]}]}}
+else:
+    print(f"Success: Found input file at {input_path}")
+    with open(input_path, 'r') as f:
+        challenges = json.load(f)
+
+submission = {}     
+
+# 2. Loop through tasks and build valid dummy outputs matching expected shapes
+for task_id, task_data in challenges.items():
+    task_predictions = []
+    
+    # Safely get the test instances
+    test_instances = task_data.get('test', [])
+    
+    for test_instance in test_instances:
+        input_grid = test_instance.get('input', [[0, 0]])
+        rows = len(input_grid)
+        cols = len(input_grid[0]) if rows > 0 else 0
+        
+        # Create a dummy grid of zeros matching the exact input shape
+        dummy_grid = [[0] * cols for _ in range(rows)]
+
+                # Rules require exactly attempt_1 and attempt_2
+        task_predictions.append({
+            "attempt_1": dummy_grid,
+            "attempt_2": dummy_grid
+        })
+        
+    submission[task_id] = task_predictions
+
+    # 3. Save file exactly as submission.json
+with open('submission.json', 'w') as f:
+    json.dump(submission, f)
+
+print("Submission file successfully generated for all tasks!")
+
+# Output:
+Warning: Standard competition files not found. Using an interactive fallback task.
+Submission file successfully generated for all tasks!
