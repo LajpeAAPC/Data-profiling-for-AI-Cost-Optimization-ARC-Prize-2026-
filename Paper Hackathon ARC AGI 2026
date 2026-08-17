@@ -1,0 +1,55 @@
+Data Profiling for AI Cost Optimization: Analysis in the ARC-AGI 2 2026 Challenge
+
+Abstract
+Companies waste massive budgets when AI systems struggle to process raw data. This project delivers an automated ETL data pipeline and a Tableau dashboard to locate data bottlenecks, providing diagnostic reporting before committing to expensive model training cycles. Artificial Intelligence systems suffer high operational costs when processing complex datasets. Structural profiling is needed at the very start to prevent holdups.
+This paper presents a data engineering framework designed to decrease financial risks. Instead of developing intense training algorithms, this project constructs an automated Extract, Transform, Load (ETL) pipeline in Python alongside an interactive Business Intelligence (BI) dashboard in Tableau to identify and profile bottlenecks before compute allocation. The darkest spot on the heatmap shows 65% of test scenarios exceeding a complex 10x10 matrix space. This is the exact data threshold where computing risks rise. This blockage holds up the process. The KPI Card shows this was revealed after profiling of the 1,000 core benchmark tasks with an average task scale of 181.9 grid cells. By pairing spatial density classifications with systematic hardware routing logic, this framework establishes a data driven method to support fewer test trials, making affordable AI more accessible in analytical structures.
+
+Introduction
+The Abstraction and Reasoning Corpus for Artificial General Intelligence (ARC-AGI) serves as an open test site for intelligence and program adaptability. However, most competitive research focuses on core model accuracy, usually ignoring the large infrastructure cost and financial budgets consumed when large systems blindly ingest highly variable spatial data matrices. Engineering a purely algorithmic solution to reach peak leaderboard metrics is still a steep barrier.
+
+This project refocuses the challenge through an operational lens: how can business intelligence and structured data profiling improve the pre-computation window? By separating task ingestion from task solving, I demonstrate an automated pipeline that profiles the physical dimensions, color density, and training restrictions of tasks. The resulting insights give less technical decision makers and operations managers a firm understanding of diagnostic reporting ability before committing to expensive GPU clusters, transforming raw, unstructured JSON inputs into transparent, actionable business intelligence assets.
+
+Background
+François Chollet introduced the ARC benchmark intelligence as efficiency at acquiring skills. The datasets are comprised of unique visual challenges where a system needs to observe a small set of input-output grid examples and successfully predict the output grid for each test.
+Since these grids have a wide variety of dimensions (ranging from 1x1 to 30x30 matrices) and feature an unpredictable layout of up to 10 distinct colors, models frequently experience processing timeouts or algorithmic failures. In commercial environments, this uncertainty causes unpredictable expenses, wasted computing time, and infrastructure strains. Data profiling methods are rarely applied to abstract AI benchmarks, leaving a significant gap in predictive bottleneck mapping—a gap this framework solves through robust schema normalization.
+
+Target for Improvements
+The primary target is the unstructured nature of the raw competition files. The public ARC-AGI dataset is shared as nested, semi-structured JSON objects. While best for flexible data distribution, this format restricts broader analytical visibility.
+Operations teams cannot quickly check standard deviation in task volumes, find data scarcity constraints, or evaluate visual density frequencies across the benchmark. To solve this, our improvements target three specific areas:
+Schema Flattening: Converting multi-layered, variable-length nested arrays into a normalized relational tabular schema (.csv) for standardized analytics.
+Risk Profiling Tier arrays: Engineering automated dimension tags to catch complex shapes before runtime processing.
+Execution Safety Fallbacks: Modifying the Python runtime script to dynamically detect hidden test files or seamlessly fall back to an active dummy schema, preventing container crashes during automated Kaggle evaluations.
+
+Solution
+The engineered solution is split into a robust backend ETL pipeline and an interactive frontend business intelligence deployment.
+1. Data Engineering & ETL Pipeline
+The backend automated pipeline, written in Python, uses the pandas and json libraries to parse the multi-tiered dataset.
+Ingestion and Dynamic Mapping: The pipeline utilizes an environment-aware search path loop to locate Kaggle input directories dynamically. If standard evaluation files are hidden during interactive editing sessions, an automated logical fallback initializes a minimal task matrix ([[0, 0], [0, 0]]) to guarantee uninterrupted notebook execution.
+Schema Transformation: Nested JSON elements are isolated, flattening the independent coordinate grids into rows. Total cell volume (Rows × Columns) and color density metrics are calculated programmatically for each task.
+Complexity Categorization: Logic-driven conditioning arrays automatically categorize incoming tasks into Low, Medium, or High operational risk categories based on total grid area thresholds, establishing a clear relational link for database warehousing.
+2. Business Intelligence Dashboard
+The structured output data is integrated directly into an interactive Tableau Public Dashboard. The visual architecture comprises:
+A Volume Matrix Heatmap: Cross-tabulating row and column counts to uncover the spatial distribution of tasks across the entire benchmark.
+A Color Density Scatter Plot: Mapping the number of unique variables against the number of available training constraints to instantly isolate data-starved instances.
+Automated KPI Cards: Generating high-level, aggregate snapshots (such as average task scale) for instant review by infrastructure operations managers.
+
+Results
+Through this profiling framework, several high-impact data-driven insights were successfully brought to light:
+The Complexity Bottleneck:
+65% of test scenarios meet or exceed a complex 10x10 matrix space. This dictates where hardware compute risks spike.
+Average Task Scale:
+Profiling of the 1,000 core benchmark tasks revealed an average task scale of 181.9 grid cells. This sets a concrete baseline for cloud memory provisioning.
+The Data Scarcity Constraint:
+High-density tasks (up to 10 colors) are paired with highly restricted training samples.
+This identifies failures caused by sample shortages rather than algorithm flaws.
+
+Crucially, the linked Kaggle notebook executed successfully within the mandatory hardware runtime environment, validating that the pipeline can run on restricted competition servers.
+
+Conclusion
+This paper demonstrates that a more strategic approach in data profiling can pull huge business value from complex AI benchmarks, without relying on expensive modeling paradigms. By converting raw JSON task matrices into a flattened, relational schema, I unlocked key visual discoveries regarding the 10x10 complexity bottleneck and task scale distributions.
+This method involves: writing resilient Python ETL scripts, structuring raw files for optimal data storage, and translating complex technical telemetry into visual executive dashboards. Ultimately, applying classical data analysis to the frontier of AGI research provides a structured, cost-efficient path forward for enterprise AI deployment.
+
+References
+Chollet, F. (2019). On the Measure of Intelligence. arXiv preprint arXiv:1911.01547.
+ARC Prize Foundation. (2026). ARC Prize 2026 Paper Track Kaggle Competition. Kaggle Platform.
+LajpeAAPC. (2026). Data Profiling for AI Cost Optimization Repository. GitHub
