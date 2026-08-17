@@ -35,3 +35,6 @@ To optimize infrastructure cost-efficiency, companies should deploy three strate
 1. **Tiered Compute Routing:** Implement an operational **preprocessing filter** based on the **10x10 matrix complexity bottleneck** discovered during benchmarking. Automatically route small, low-complexity grids (the remaining **35% of scenarios under 10x10 cells) to lower-cost,** standard CPU instances. This reserves **expensive GPU infrastructure exclusively for the 65% of high-tier clusters that meet or exceed this 10x10 threshold,** optimizing infrastructure spend."
 2. **Synthetic Data Augmentation:** Prioritize synthetic expansion pipelines for complex color densities to **artificially boost training samples before run-time,** minimizing costly, repetitive live infrastructure trials.
 3. **Standardized Common-Case Profiling:** Focus near-term deployment budgets on the **most frequent grid dimensions mapped in the volume matrix,** establishing a stable, cost-efficient operational baseline **before scaling to edge-case anomalies.**
+
+   Read the full paper here: https://github.com/LajpeAAPC/Data-profiling-for-AI-Cost-Optimization-ARC-Prize-2026-/blob/main/Paper%20Hackathon%20ARC%20AGI%202026
+   
